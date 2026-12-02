@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:51:37.477700+08:00",
-  "total": 178,
+  "updated_at": "2026-12-02T09:23:12.727954+08:00",
+  "total": 176,
   "activity_total": 51,
   "org_count": 68,
   "successful_org_count": 68,
@@ -1950,24 +1950,6 @@
       "is_activity": true,
       "src_org": "和美鎮公所",
       "history_checked_at": "2026-12-02"
-    },
-    {
-      "id": "16015B",
-      "title": "和美鎮116年度幸福巴士駕駛勞務採購案",
-      "org": "彰化縣和美鎮公所",
-      "region": "彰化",
-      "town": "和美鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "600,000",
-      "date": "115/11/26",
-      "deadline": "115/12/02",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTk1NjI=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "和美鎮公所"
     },
     {
       "id": "15123B",
@@ -4067,24 +4049,6 @@
       "status": "招標中",
       "winner": "",
       "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTk4Mzk=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "中埔鄉公所"
-    },
-    {
-      "id": "1150103",
-      "title": "116年中埔鄉慈恩堂環境維護及清潔工作案",
-      "org": "嘉義縣中埔鄉公所",
-      "region": "嘉義",
-      "town": "中埔鄉",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,000,000",
-      "date": "115/11/25",
-      "deadline": "115/12/02",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTc2NDM=",
       "history": [],
       "is_activity": false,
       "src_org": "中埔鄉公所"
