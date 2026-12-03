@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T06:01:03.525023+08:00",
-  "total": 191,
+  "updated_at": "2026-12-03T09:18:21.642288+08:00",
+  "total": 188,
   "activity_total": 54,
   "org_count": 68,
   "successful_org_count": 68,
@@ -509,24 +509,6 @@
         }
       ],
       "is_activity": true,
-      "src_org": "雲林縣政府"
-    },
-    {
-      "id": "1152F10030",
-      "title": "116年度「雲林縣捕蜂捉蛇為民服務計畫開口契約勞務採購案(預估)」",
-      "org": "雲林縣政府",
-      "region": "雲林",
-      "town": "雲林縣",
-      "type": "勞務",
-      "recruit_type": "公開招標",
-      "budget": "10,200,000",
-      "date": "115/11/26",
-      "deadline": "115/12/03",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTk5OTk=",
-      "history": [],
-      "is_activity": false,
       "src_org": "雲林縣政府"
     },
     {
@@ -2099,24 +2081,6 @@
       "history_checked_at": "2026-12-02"
     },
     {
-      "id": "15123B",
-      "title": "115年度和美鎮都市計畫樁位測定、恢復補建暨更正測量作業",
-      "org": "彰化縣和美鎮公所",
-      "region": "彰化",
-      "town": "和美鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,496,000",
-      "date": "115/11/19",
-      "deadline": "115/12/03",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTExOTY=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "和美鎮公所"
-    },
-    {
       "id": "11512-202",
       "title": "116年度鹿港鎮公共廁所及廣場委外清潔採購案",
       "org": "彰化縣鹿港鎮公所",
@@ -2587,18 +2551,9 @@
         {
           "year": 2025,
           "title": "113HA536C1 114年度嘉義縣義竹社區公共托育家園委託營運計畫",
-          "winner": "社團法人臺南市茉兒教育啟航協會",
-          "award_price": "3,660,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2024,
-          "title": "112HH616C1 113年度嘉義縣義竹社區公共托育家園委託營運計畫",
-          "winner": "社團法人中華民國文教產業發展暨補習服務品",
-          "award_price": "3,657,484元",
-          "bidder_count": "1",
+          "winner": "查無資料",
+          "award_price": "查無資料",
+          "bidder_count": "查無資料",
           "base_price": "未公開",
           "budget": ""
         }
@@ -4253,24 +4208,6 @@
       "history": [],
       "is_activity": false,
       "src_org": "太保市公所"
-    },
-    {
-      "id": "11529",
-      "title": "11６年度朴子市颱風、豪雨、水災災害緊急應變與搶險搶修(含轄內縣鄉道)開口契約",
-      "org": "嘉義縣朴子市公所",
-      "region": "嘉義",
-      "town": "朴子市",
-      "type": "勞務",
-      "recruit_type": "公開招標",
-      "budget": "2,000,000",
-      "date": "115/11/24",
-      "deadline": "115/12/07",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzEzOTcwNjM=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "朴子市公所"
     },
     {
       "id": "115111901",
