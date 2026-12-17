@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T19:58:57.491875+08:00",
-  "total": 122,
-  "activity_total": 29,
+  "updated_at": "2026-12-17T09:04:46.210613+08:00",
+  "total": 132,
+  "activity_total": 31,
   "org_count": 68,
   "successful_org_count": 68,
   "failed_orgs": [],
@@ -171,43 +171,6 @@
       "src_org": "雲林縣政府"
     },
     {
-      "id": "1152B30022",
-      "title": "116年新春漫遊雲林交通接駁服務案",
-      "org": "雲林縣政府",
-      "region": "雲林",
-      "town": "雲林縣",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,197,000",
-      "date": "115/12/09",
-      "deadline": "115/12/17",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MTcxNzg=",
-      "history": [
-        {
-          "year": 2026,
-          "title": "1152B30004 115年新春漫遊雲林交通接駁服務案",
-          "winner": "高鼎遊覽車客運股份有限公司",
-          "award_price": "1,246,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2024,
-          "title": "1132B30021 114年新春漫遊雲林及春節期間高鐵返鄉交通接駁服務",
-          "winner": "嘉義汽車客運股份有限公司",
-          "award_price": "1,510,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        }
-      ],
-      "is_activity": true,
-      "src_org": "雲林縣政府"
-    },
-    {
       "id": "1151201",
       "title": "公告應回收再利用廢棄物(豬毛R-0116及禽畜糞R-0101、農業汙泥R-0908)",
       "org": "雲林縣政府",
@@ -314,24 +277,6 @@
       "history": [],
       "is_activity": false,
       "src_org": "雲林縣政府"
-    },
-    {
-      "id": "1151208",
-      "title": "116年虎尾鎮運動場館委託清潔維護勞務採購",
-      "org": "雲林縣虎尾鎮公所",
-      "region": "雲林",
-      "town": "虎尾鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,249,400",
-      "date": "115/12/15",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjU4ODQ=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "虎尾鎮公所"
     },
     {
       "id": "115-64",
@@ -441,6 +386,42 @@
       "history": [],
       "is_activity": false,
       "src_org": "臺西鄉公所"
+    },
+    {
+      "id": "116CH02",
+      "title": "116年度四湖鄉移動式抽水機運輸操作委託勞務案(預估)",
+      "org": "雲林縣四湖鄉公所",
+      "region": "雲林",
+      "town": "四湖鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,294,000",
+      "date": "115/12/17",
+      "deadline": "115/12/22",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAxNzI=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "四湖鄉公所"
+    },
+    {
+      "id": "116-017-003-321",
+      "title": "彰化縣政府116年彰化軍人忠靈祠綠植整理維護案",
+      "org": "彰化縣政府",
+      "region": "彰化",
+      "town": "彰化縣",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "724,400",
+      "date": "115/12/17",
+      "deadline": "115/12/24",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAyMDM=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "彰化縣政府"
     },
     {
       "id": "116-112-005-325",
@@ -926,6 +907,25 @@
       "src_org": "彰化縣政府"
     },
     {
+      "id": "A115-109",
+      "title": "彰化縣彰化市公所116年度員工環境教育研習活動",
+      "org": "彰化縣彰化市公所",
+      "region": "彰化",
+      "town": "彰化市",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,485,000",
+      "date": "115/12/17",
+      "deadline": "115/12/31",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjkwODY=",
+      "history": [],
+      "is_activity": true,
+      "src_org": "彰化市公所",
+      "history_checked_at": "2026-12-17"
+    },
+    {
       "id": "A115-105",
       "title": "彰化市116年移動式抽水機委託維護保養及運輸操作(開口契約)",
       "org": "彰化縣彰化市公所",
@@ -1255,6 +1255,43 @@
       "src_org": "二林鎮公所"
     },
     {
+      "id": "116-020",
+      "title": "田中鎮116年度社區觀摩暨志工參訪活動",
+      "org": "彰化縣田中鎮公所",
+      "region": "彰化",
+      "town": "田中鎮",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "600,000",
+      "date": "115/12/17",
+      "deadline": "115/12/22",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAyOTg=",
+      "history": [],
+      "is_activity": true,
+      "src_org": "田中鎮公所",
+      "history_checked_at": "2026-12-17"
+    },
+    {
+      "id": "11532",
+      "title": "北斗鎮116年度公共路燈維護及新裝設勞務開口契約",
+      "org": "彰化縣北斗鎮公所",
+      "region": "彰化",
+      "town": "北斗鎮",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "3,787,000",
+      "date": "115/12/17",
+      "deadline": "115/12/23",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mjg4NDg=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "北斗鎮公所"
+    },
+    {
       "id": "11537",
       "title": "「2027花在彰化 吃在北斗」光環境營造",
       "org": "彰化縣北斗鎮公所",
@@ -1448,6 +1485,24 @@
       "history_checked_at": "2026-12-16"
     },
     {
+      "id": "115-15831",
+      "title": "二水鄉116年度公共路燈設置及修復(開口合約)",
+      "org": "彰化縣二水鄉公所",
+      "region": "彰化",
+      "town": "二水鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,450,000",
+      "date": "115/12/17",
+      "deadline": "115/12/24",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzA0MDA=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "二水鄉公所"
+    },
+    {
       "id": "115-15227",
       "title": "116年度檔案回溯建檔委外作業勞務採購案(開口合約)",
       "org": "彰化縣二水鄉公所",
@@ -1482,6 +1537,24 @@
       "history": [],
       "is_activity": false,
       "src_org": "田尾鄉公所"
+    },
+    {
+      "id": "115QL678",
+      "title": "116年度嘉義大埔美精密機械園區駐衛保全服務",
+      "org": "嘉義縣政府",
+      "region": "嘉義",
+      "town": "嘉義縣",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "7,400,000",
+      "date": "115/12/17",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAwMjA=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "嘉義縣政府"
     },
     {
       "id": "115HA679",
@@ -1890,6 +1963,70 @@
       "src_org": "嘉義縣政府"
     },
     {
+      "id": "115220",
+      "title": "嘉義市116年輔具資源中心服務案",
+      "org": "嘉義市政府",
+      "region": "嘉義",
+      "town": "嘉義市",
+      "type": "勞務",
+      "recruit_type": "經公開評選或公開徵求之限制性招標",
+      "budget": "20,498,900",
+      "date": "115/12/17",
+      "deadline": "115/12/24",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAyNTM=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "嘉義市政府"
+    },
+    {
+      "id": "A115038",
+      "title": "116年度「弱勢失能長輩及身障者賦能訓練計畫」暨「公園樂齡健康促進計畫」",
+      "org": "嘉義市政府衛生局",
+      "region": "嘉義",
+      "town": "嘉義市",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "4,112,000",
+      "date": "115/12/17",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjkxMDE=",
+      "history": [
+        {
+          "year": 2026,
+          "title": "A114036 115年度「弱勢失能長輩及身障者賦能訓練計畫」暨「公園樂齡健康促進計畫採購案",
+          "winner": "翔宇物理治療所",
+          "award_price": "4,028,796元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        },
+        {
+          "year": 2025,
+          "title": "A113049 114年度「弱勢失能長輩及身障者賦能訓練計畫」暨「公園樂齡健康促進計畫」",
+          "winner": "翔宇物理治療所",
+          "award_price": "3,770,068元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        },
+        {
+          "year": 2024,
+          "title": "A112049 113年度辦理弱勢失能長輩及身障者樂齡健康促進計畫",
+          "winner": "翔宇物理治療所",
+          "award_price": "3,466,348元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        }
+      ],
+      "is_activity": true,
+      "src_org": "嘉義市政府"
+    },
+    {
       "id": "115363",
       "title": "116年度蘭潭景區環境及公廁清潔維護工作",
       "org": "嘉義市政府",
@@ -2090,7 +2227,7 @@
       "src_org": "嘉義市政府"
     },
     {
-      "id": "1151208-14a2",
+      "id": "1151208",
       "title": "(更正公告) 嘉義市果菜市場股份有限公司116年蔬果廢棄物處理工作勞務採購案",
       "org": "嘉義市政府",
       "region": "嘉義",
@@ -2429,6 +2566,24 @@
       "src_org": "朴子市公所"
     },
     {
+      "id": "1150026",
+      "title": "布袋鎮公所116年度大型移動式抽水機颱風豪雨緊急調度(開口契約)",
+      "org": "嘉義縣布袋鎮公所",
+      "region": "嘉義",
+      "town": "布袋鎮",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "2,000,000",
+      "date": "115/12/17",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjkyMjk=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "布袋鎮公所"
+    },
+    {
       "id": "115D03",
       "title": "116年度嘉義縣布袋鎮滯洪池環境維護(開口契約)",
       "org": "嘉義縣布袋鎮公所",
@@ -2591,6 +2746,42 @@
       "history": [],
       "is_activity": false,
       "src_org": "東石鄉公所"
+    },
+    {
+      "id": "11523507",
+      "title": "116年度庶務性工作委外服務",
+      "org": "嘉義縣竹崎鄉公所",
+      "region": "嘉義",
+      "town": "竹崎鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "256,200",
+      "date": "115/12/17",
+      "deadline": "115/12/21",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjkyMDY=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "竹崎鄉公所"
+    },
+    {
+      "id": "1151208-d0fa",
+      "title": "116年虎尾鎮運動場館委託清潔維護勞務採購",
+      "org": "雲林縣虎尾鎮公所",
+      "region": "雲林",
+      "town": "虎尾鎮",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,249,400",
+      "date": "115/12/15",
+      "deadline": "115/12/22",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjU4ODQ=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "虎尾鎮公所"
     }
   ]
 }
