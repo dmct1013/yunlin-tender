@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:05:51.662729+08:00",
+  "updated_at": "2026-12-20T10:21:23.978300+08:00",
   "total": 115,
   "activity_total": 29,
   "org_count": 68,
@@ -992,6 +992,25 @@
       "src_org": "二林鎮公所"
     },
     {
+      "id": "116-020",
+      "title": "田中鎮116年度社區觀摩暨志工參訪活動",
+      "org": "彰化縣田中鎮公所",
+      "region": "彰化",
+      "town": "田中鎮",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "600,000",
+      "date": "115/12/17",
+      "deadline": "115/12/22",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAyOTg=",
+      "history": [],
+      "is_activity": true,
+      "src_org": "田中鎮公所",
+      "history_checked_at": "2026-12-17"
+    },
+    {
       "id": "11532",
       "title": "北斗鎮116年度公共路燈維護及新裝設勞務開口契約",
       "org": "彰化縣北斗鎮公所",
@@ -1117,6 +1136,24 @@
       "history": [],
       "is_activity": false,
       "src_org": "伸港鄉公所"
+    },
+    {
+      "id": "11511",
+      "title": "116年秀水鄉轄內公園環境維護及緊急搶修(開口契約)",
+      "org": "彰化縣秀水鄉公所",
+      "region": "彰化",
+      "town": "秀水鄉",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "800,000",
+      "date": "115/12/16",
+      "deadline": "115/12/22",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mjc3NjU=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "秀水鄉公所"
     },
     {
       "id": "11575",
@@ -2428,43 +2465,6 @@
       ],
       "is_activity": true,
       "src_org": "大埔鄉公所"
-    },
-    {
-      "id": "116-020",
-      "title": "田中鎮116年度社區觀摩暨志工參訪活動",
-      "org": "彰化縣田中鎮公所",
-      "region": "彰化",
-      "town": "田中鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "600,000",
-      "date": "115/12/17",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAyOTg=",
-      "history": [],
-      "is_activity": true,
-      "src_org": "田中鎮公所",
-      "history_checked_at": "2026-12-17"
-    },
-    {
-      "id": "11511",
-      "title": "116年秀水鄉轄內公園環境維護及緊急搶修(開口契約)",
-      "org": "彰化縣秀水鄉公所",
-      "region": "彰化",
-      "town": "秀水鄉",
-      "type": "勞務",
-      "recruit_type": "公開招標",
-      "budget": "800,000",
-      "date": "115/12/16",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mjc3NjU=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "秀水鄉公所"
     }
   ]
 }
