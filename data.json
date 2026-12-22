@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T15:07:09.705989+08:00",
-  "total": 95,
-  "activity_total": 23,
+  "updated_at": "2026-12-22T21:53:50.274841+08:00",
+  "total": 90,
+  "activity_total": 21,
   "org_count": 68,
   "successful_org_count": 68,
   "failed_orgs": [],
@@ -389,24 +389,6 @@
       "history": [],
       "is_activity": false,
       "src_org": "臺西鄉公所"
-    },
-    {
-      "id": "116CH02",
-      "title": "116年度四湖鄉移動式抽水機運輸操作委託勞務案(預估)",
-      "org": "雲林縣四湖鄉公所",
-      "region": "雲林",
-      "town": "四湖鄉",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,294,000",
-      "date": "115/12/17",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzAxNzI=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "四湖鄉公所"
     },
     {
       "id": "116-094-035-344",
@@ -929,43 +911,6 @@
       "is_activity": true,
       "src_org": "和美鎮公所",
       "history_checked_at": "2026-12-16"
-    },
-    {
-      "id": "115061",
-      "title": "116年度社群平臺維運、美編及文宣勞務承攬案",
-      "org": "彰化縣溪湖鎮公所",
-      "region": "彰化",
-      "town": "溪湖鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "741,595",
-      "date": "115/12/14",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjMzMjk=",
-      "history": [
-        {
-          "year": 2026,
-          "title": "1150600055 115年度社群平臺維運、美編及文宣勞務承攬採購案",
-          "winner": "萬通世界人力資源股份有限公司",
-          "award_price": "2,204,514元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2025,
-          "title": "1130600887 「114年度社群平臺維運、美編及文宣勞務承攬」採購案",
-          "winner": "萬通國際人力開發股份有限公司",
-          "award_price": "2,532,134元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        }
-      ],
-      "is_activity": true,
-      "src_org": "溪湖鎮公所"
     },
     {
       "id": "11532",
@@ -1874,24 +1819,6 @@
       "src_org": "布袋鎮公所"
     },
     {
-      "id": "115D03",
-      "title": "116年度嘉義縣布袋鎮滯洪池環境維護(開口契約)",
-      "org": "嘉義縣布袋鎮公所",
-      "region": "嘉義",
-      "town": "布袋鎮",
-      "type": "勞務",
-      "recruit_type": "經公開評選或公開徵求之限制性招標",
-      "budget": "3,560,000",
-      "date": "115/12/11",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjA2ODc=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "布袋鎮公所"
-    },
-    {
       "id": "a2702",
       "title": "民雄鄉公所116年度移動式抽水機維護保養及運輸操作",
       "org": "嘉義縣民雄鄉公所",
@@ -1941,61 +1868,6 @@
       "status": "招標中",
       "winner": "",
       "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzE1Njk=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "東石鄉公所"
-    },
-    {
-      "id": "115070",
-      "title": "嘉義縣116年度鄉鎮市財稅工作會報活動",
-      "org": "嘉義縣東石鄉公所",
-      "region": "嘉義",
-      "town": "東石鄉",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "720,000",
-      "date": "115/12/15",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjU0OTQ=",
-      "history": [
-        {
-          "year": 2025,
-          "title": "11354 嘉義縣114年度鄉鎮市財稅工作會報活動",
-          "winner": "新港旅行社有限公司",
-          "award_price": "700,000元",
-          "bidder_count": "3",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2024,
-          "title": "113yz004 嘉義縣113年度鄉鎮市財稅工作會報活動",
-          "winner": "大山旅行社有限公司",
-          "award_price": "800,000元",
-          "bidder_count": "2",
-          "base_price": "未公開",
-          "budget": ""
-        }
-      ],
-      "is_activity": true,
-      "src_org": "東石鄉公所"
-    },
-    {
-      "id": "115069",
-      "title": "116年度東石鄉路燈委託專業維修維護開口契約",
-      "org": "嘉義縣東石鄉公所",
-      "region": "嘉義",
-      "town": "東石鄉",
-      "type": "勞務",
-      "recruit_type": "經公開評選或公開徵求之限制性招標",
-      "budget": "5,400,000",
-      "date": "115/12/11",
-      "deadline": "115/12/22",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjA3OTc=",
       "history": [],
       "is_activity": false,
       "src_org": "東石鄉公所"
