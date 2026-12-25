@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:36:57.368680+08:00",
+  "updated_at": "2026-12-25T14:44:20.732782+08:00",
   "total": 90,
   "activity_total": 22,
   "org_count": 68,
@@ -7,6 +7,24 @@
   "failed_orgs": [],
   "stale_count": 0,
   "tenders": [
+    {
+      "id": "1152R10048",
+      "title": "(更正公告) 116年度雲林縣政府「AI可信引用客服系統」採購案",
+      "org": "雲林縣政府",
+      "region": "雲林",
+      "town": "雲林縣",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,000,000",
+      "date": "115/12/28",
+      "deadline": "116/01/05",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzA3Njc=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "雲林縣政府"
+    },
     {
       "id": "1152H10129",
       "title": "雲林縣縣定古蹟虎尾自來水廠修復及再利用計畫暨規劃設計(含因應計畫)",
@@ -95,24 +113,6 @@
       "status": "招標中",
       "winner": "",
       "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI5MjY=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "雲林縣政府"
-    },
-    {
-      "id": "1152R10048",
-      "title": "116年度雲林縣政府「AI可信引用客服系統」採購案",
-      "org": "雲林縣政府",
-      "region": "雲林",
-      "town": "雲林縣",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,000,000",
-      "date": "115/12/18",
-      "deadline": "115/12/29",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzA3Njc=",
       "history": [],
       "is_activity": false,
       "src_org": "雲林縣政府"
