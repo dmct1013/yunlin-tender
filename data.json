@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:14:07.951549+08:00",
+  "updated_at": "2026-12-26T14:28:49.153768+08:00",
   "total": 90,
   "activity_total": 22,
   "org_count": 68,
@@ -180,6 +180,42 @@
       ],
       "is_activity": true,
       "src_org": "虎尾鎮公所"
+    },
+    {
+      "id": "1151223",
+      "title": "2027草嶺櫻花季交通接駁服務",
+      "org": "雲林縣古坑鄉公所",
+      "region": "雲林",
+      "town": "古坑鄉",
+      "type": "勞務",
+      "recruit_type": "經公開評選或公開徵求之限制性招標",
+      "budget": "3,242,600",
+      "date": "115/12/24",
+      "deadline": "116/01/05",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzc4NDI=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "古坑鄉公所"
+    },
+    {
+      "id": "1151218",
+      "title": "116年「石壁北天宮-雲嶺之丘（經五元二角）」市區客運路線解說服務計畫執行案",
+      "org": "雲林縣古坑鄉公所",
+      "region": "雲林",
+      "town": "古坑鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "538,000",
+      "date": "115/12/21",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI4MTA=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "古坑鄉公所"
     },
     {
       "id": "115-89",
@@ -1873,42 +1909,6 @@
       ],
       "is_activity": true,
       "src_org": "大埔鄉公所"
-    },
-    {
-      "id": "1151223",
-      "title": "2027草嶺櫻花季交通接駁服務",
-      "org": "雲林縣古坑鄉公所",
-      "region": "雲林",
-      "town": "古坑鄉",
-      "type": "勞務",
-      "recruit_type": "經公開評選或公開徵求之限制性招標",
-      "budget": "3,242,600",
-      "date": "115/12/24",
-      "deadline": "116/01/05",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzc4NDI=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "古坑鄉公所"
-    },
-    {
-      "id": "1151218",
-      "title": "116年「石壁北天宮-雲嶺之丘（經五元二角）」市區客運路線解說服務計畫執行案",
-      "org": "雲林縣古坑鄉公所",
-      "region": "雲林",
-      "town": "古坑鄉",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "538,000",
-      "date": "115/12/21",
-      "deadline": "115/12/29",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI4MTA=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "古坑鄉公所"
     }
   ]
 }
