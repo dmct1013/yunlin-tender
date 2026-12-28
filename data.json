@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-27T14:17:24.835200+08:00",
-  "total": 90,
-  "activity_total": 22,
+  "updated_at": "2026-12-28T10:27:35.749217+08:00",
+  "total": 93,
+  "activity_total": 19,
   "org_count": 68,
   "successful_org_count": 68,
   "failed_orgs": [],
   "stale_count": 0,
   "tenders": [
+    {
+      "id": "1152E10077",
+      "title": "雲林縣社會救助關懷暨自立脫貧服務計畫",
+      "org": "雲林縣政府",
+      "region": "雲林",
+      "town": "雲林縣",
+      "type": "勞務",
+      "recruit_type": "經公開評選或公開徵求之限制性招標",
+      "budget": "1,707,000",
+      "date": "115/12/28",
+      "deadline": "116/01/05",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzk4NTE=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "雲林縣政府"
+    },
     {
       "id": "1152R10048",
       "title": "(更正公告) 116年度雲林縣政府「AI可信引用客服系統」採購案",
@@ -136,52 +154,6 @@
       "src_org": "雲林縣政府"
     },
     {
-      "id": "1151209",
-      "title": "虎尾鎮116年社區培力專業輔導計畫委託專業服務",
-      "org": "雲林縣虎尾鎮公所",
-      "region": "雲林",
-      "town": "虎尾鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,495,000",
-      "date": "115/12/22",
-      "deadline": "115/12/29",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzUwMDg=",
-      "history": [
-        {
-          "year": 2026,
-          "title": "115-F007 褒忠鄉115年社區培力專業輔導計畫",
-          "winner": "土也環境股份有限公司",
-          "award_price": "1,000,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2025,
-          "title": "114-82 「西螺鎮115年度社區培力專業輔導計畫」勞務採購案",
-          "winner": "可遊永續股份有限公司",
-          "award_price": "1,250,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2024,
-          "title": "113-06 「西螺鎮113年度社區培力專業輔導計畫」勞務採購案",
-          "winner": "可遊永續股份有限公司",
-          "award_price": "750,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        }
-      ],
-      "is_activity": true,
-      "src_org": "虎尾鎮公所"
-    },
-    {
       "id": "1151223",
       "title": "2027草嶺櫻花季交通接駁服務",
       "org": "雲林縣古坑鄉公所",
@@ -218,6 +190,24 @@
       "src_org": "古坑鄉公所"
     },
     {
+      "id": "115027",
+      "title": "116年度崙背鄉路燈裝設及維護開口契約",
+      "org": "雲林縣崙背鄉公所",
+      "region": "雲林",
+      "town": "崙背鄉",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "1,800,000",
+      "date": "115/12/28",
+      "deadline": "116/01/12",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzk2MDE=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "崙背鄉公所"
+    },
+    {
       "id": "115-89",
       "title": "雲林縣麥寮鄉2027產業活化系列活動",
       "org": "雲林縣麥寮鄉公所",
@@ -234,7 +224,7 @@
       "history": [],
       "is_activity": true,
       "src_org": "麥寮鄉公所",
-      "history_checked_at": "2026-12-21"
+      "history_checked_at": "2026-12-28"
     },
     {
       "id": "522-1160101",
@@ -301,7 +291,7 @@
       "src_org": "臺西鄉公所"
     },
     {
-      "id": "1151209-20c0",
+      "id": "1151209",
       "title": "116年度臺西鄉鄉民意外傷害保險",
       "org": "雲林縣臺西鄉公所",
       "region": "雲林",
@@ -335,6 +325,42 @@
       "history": [],
       "is_activity": false,
       "src_org": "四湖鄉公所"
+    },
+    {
+      "id": "116-087-006-331",
+      "title": "116年度區段徵收及市地重劃區土地定期環境整理",
+      "org": "彰化縣政府",
+      "region": "彰化",
+      "town": "彰化縣",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "2,100,222",
+      "date": "115/12/28",
+      "deadline": "116/01/07",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0NDAwMjY=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "彰化縣政府"
+    },
+    {
+      "id": "115-063-070-331",
+      "title": "116年彰化縣污染防治潔淨海洋-海洋廢棄物治理（開口契約）",
+      "org": "彰化縣政府",
+      "region": "彰化",
+      "town": "彰化縣",
+      "type": "勞務",
+      "recruit_type": "公開招標",
+      "budget": "1,475,000",
+      "date": "115/12/28",
+      "deadline": "116/01/05",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzk2NDY=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "彰化縣政府"
     },
     {
       "id": "116-093-007-325",
@@ -462,25 +488,6 @@
       "history": [],
       "is_activity": false,
       "src_org": "彰化縣政府"
-    },
-    {
-      "id": "115-066-073-344",
-      "title": "(更正公告) 2027年東京及新加坡國際食品展－彰化優鮮館參展設計規劃委託案",
-      "org": "彰化縣政府",
-      "region": "彰化",
-      "town": "彰化縣",
-      "type": "勞務",
-      "recruit_type": "經公開評選或公開徵求之限制性招標",
-      "budget": "1,852,000",
-      "date": "115/12/21",
-      "deadline": "115/12/28",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjYyNDk=",
-      "history": [],
-      "is_activity": true,
-      "src_org": "彰化縣政府",
-      "history_checked_at": "2026-12-22"
     },
     {
       "id": "116-174-018-344",
@@ -786,43 +793,6 @@
       "src_org": "二林鎮公所"
     },
     {
-      "id": "11535",
-      "title": "(更正公告) 2027北斗鎮慶祝元宵節晚會暨摸彩活動規劃與執行",
-      "org": "彰化縣北斗鎮公所",
-      "region": "彰化",
-      "town": "北斗鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "550,000",
-      "date": "115/12/16",
-      "deadline": "115/12/28",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjU5MTM=",
-      "history": [
-        {
-          "year": 2026,
-          "title": "11426 2026北斗鎮慶祝元宵節晚會暨摸彩活動規劃與執行",
-          "winner": "彰化縣公益福利促進協會",
-          "award_price": "550,000元",
-          "bidder_count": "2",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2025,
-          "title": "11336 2025北斗鎮慶祝元宵節晚會暨摸彩活動規劃與執行",
-          "winner": "自要大娛樂有限公司",
-          "award_price": "550,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        }
-      ],
-      "is_activity": true,
-      "src_org": "北斗鎮公所"
-    },
-    {
       "id": "115-20416",
       "title": "大村鄉公所116年度清潔隊車輛機具引擎、電機維修保養等服務",
       "org": "彰化縣大村鄉公所",
@@ -895,22 +865,22 @@
       "src_org": "秀水鄉公所"
     },
     {
-      "id": "1151028",
-      "title": "「溪州鄉清潔隊環保設施興辦事業計畫暨特定目的事業用地變更」委託技術服務案",
-      "org": "彰化縣溪州鄉公所",
-      "region": "彰化",
-      "town": "溪州鄉",
+      "id": "115GL710",
+      "title": "116年度嘉義縣農產品牌系統維運及管理委託專業服務案",
+      "org": "嘉義縣政府",
+      "region": "嘉義",
+      "town": "嘉義縣",
       "type": "勞務",
       "recruit_type": "公開取得報價單或企劃書",
-      "budget": "800,000",
-      "date": "115/12/21",
-      "deadline": "115/12/29",
+      "budget": "1,000,000",
+      "date": "115/12/28",
+      "deadline": "116/01/05",
       "status": "招標中",
       "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI3Nzg=",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0NDAxNTU=",
       "history": [],
       "is_activity": false,
-      "src_org": "溪州鄉公所"
+      "src_org": "嘉義縣政府"
     },
     {
       "id": "115HL702",
@@ -1309,6 +1279,24 @@
       "history": [],
       "is_activity": false,
       "src_org": "嘉義縣政府"
+    },
+    {
+      "id": "11602",
+      "title": "116年嘉義市強韌臺灣大規模風災震災整備與協作計畫委託專業服務案",
+      "org": "嘉義市政府消防局",
+      "region": "嘉義",
+      "town": "嘉義市",
+      "type": "勞務",
+      "recruit_type": "經公開評選或公開徵求之限制性招標",
+      "budget": "4,432,000",
+      "date": "115/12/28",
+      "deadline": "116/01/05",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzk2Mzg=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "嘉義市政府"
     },
     {
       "id": "115A128",
@@ -1711,43 +1699,6 @@
       "src_org": "嘉義市政府"
     },
     {
-      "id": "11606",
-      "title": "116年義消暨志工「人身意外險」及「團體福利壽險」",
-      "org": "嘉義市政府消防局",
-      "region": "嘉義",
-      "town": "嘉義市",
-      "type": "勞務",
-      "recruit_type": "公開招標",
-      "budget": "1,582,060",
-      "date": "115/12/14",
-      "deadline": "115/12/28",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjM0NTM=",
-      "history": [],
-      "is_activity": true,
-      "src_org": "嘉義市政府",
-      "history_checked_at": "2026-12-21"
-    },
-    {
-      "id": "115371",
-      "title": "116年度嘉義市公車候車設施維護暨清潔",
-      "org": "嘉義市政府",
-      "region": "嘉義",
-      "town": "嘉義市",
-      "type": "勞務",
-      "recruit_type": "公開招標",
-      "budget": "2,000,000",
-      "date": "115/12/14",
-      "deadline": "115/12/28",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MjMzNTQ=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "嘉義市政府"
-    },
-    {
       "id": "1150026",
       "title": "布袋鎮公所116年度大型移動式抽水機颱風豪雨緊急調度(開口契約)",
       "org": "嘉義縣布袋鎮公所",
@@ -1818,6 +1769,24 @@
       "history": [],
       "is_activity": false,
       "src_org": "鹿草鄉公所"
+    },
+    {
+      "id": "115C22",
+      "title": "116年度水上鄉移動式抽水機運輸操作開口契約",
+      "org": "嘉義縣水上鄉公所",
+      "region": "嘉義",
+      "town": "水上鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,200,000",
+      "date": "115/12/28",
+      "deadline": "116/01/04",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0Mzk5ODk=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "水上鄉公所"
     },
     {
       "id": "115C21",
@@ -1909,6 +1878,70 @@
       ],
       "is_activity": true,
       "src_org": "大埔鄉公所"
+    },
+    {
+      "id": "1151209-d0fa",
+      "title": "虎尾鎮116年社區培力專業輔導計畫委託專業服務",
+      "org": "雲林縣虎尾鎮公所",
+      "region": "雲林",
+      "town": "虎尾鎮",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,495,000",
+      "date": "115/12/22",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzUwMDg=",
+      "history": [
+        {
+          "year": 2026,
+          "title": "115-F007 褒忠鄉115年社區培力專業輔導計畫",
+          "winner": "土也環境股份有限公司",
+          "award_price": "1,000,000元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        },
+        {
+          "year": 2025,
+          "title": "114-82 「西螺鎮115年度社區培力專業輔導計畫」勞務採購案",
+          "winner": "可遊永續股份有限公司",
+          "award_price": "1,250,000元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        },
+        {
+          "year": 2024,
+          "title": "113-06 「西螺鎮113年度社區培力專業輔導計畫」勞務採購案",
+          "winner": "可遊永續股份有限公司",
+          "award_price": "750,000元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        }
+      ],
+      "is_activity": true,
+      "src_org": "虎尾鎮公所"
+    },
+    {
+      "id": "1151028",
+      "title": "「溪州鄉清潔隊環保設施興辦事業計畫暨特定目的事業用地變更」委託技術服務案",
+      "org": "彰化縣溪州鄉公所",
+      "region": "彰化",
+      "town": "溪州鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "800,000",
+      "date": "115/12/21",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI3Nzg=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "溪州鄉公所"
     }
   ]
 }
