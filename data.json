@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:27:35.749217+08:00",
+  "updated_at": "2026-12-28T15:13:03.928392+08:00",
   "total": 93,
   "activity_total": 19,
   "org_count": 68,
@@ -154,6 +154,52 @@
       "src_org": "雲林縣政府"
     },
     {
+      "id": "1151209",
+      "title": "虎尾鎮116年社區培力專業輔導計畫委託專業服務",
+      "org": "雲林縣虎尾鎮公所",
+      "region": "雲林",
+      "town": "虎尾鎮",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "1,495,000",
+      "date": "115/12/22",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzUwMDg=",
+      "history": [
+        {
+          "year": 2026,
+          "title": "115-F007 褒忠鄉115年社區培力專業輔導計畫",
+          "winner": "土也環境股份有限公司",
+          "award_price": "1,000,000元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        },
+        {
+          "year": 2025,
+          "title": "114-82 「西螺鎮115年度社區培力專業輔導計畫」勞務採購案",
+          "winner": "可遊永續股份有限公司",
+          "award_price": "1,250,000元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        },
+        {
+          "year": 2024,
+          "title": "113-06 「西螺鎮113年度社區培力專業輔導計畫」勞務採購案",
+          "winner": "可遊永續股份有限公司",
+          "award_price": "750,000元",
+          "bidder_count": "1",
+          "base_price": "未公開",
+          "budget": ""
+        }
+      ],
+      "is_activity": true,
+      "src_org": "虎尾鎮公所"
+    },
+    {
       "id": "1151223",
       "title": "2027草嶺櫻花季交通接駁服務",
       "org": "雲林縣古坑鄉公所",
@@ -291,7 +337,7 @@
       "src_org": "臺西鄉公所"
     },
     {
-      "id": "1151209",
+      "id": "1151209-20c0",
       "title": "116年度臺西鄉鄉民意外傷害保險",
       "org": "雲林縣臺西鄉公所",
       "region": "雲林",
@@ -863,6 +909,24 @@
       "history": [],
       "is_activity": false,
       "src_org": "秀水鄉公所"
+    },
+    {
+      "id": "1151028",
+      "title": "「溪州鄉清潔隊環保設施興辦事業計畫暨特定目的事業用地變更」委託技術服務案",
+      "org": "彰化縣溪州鄉公所",
+      "region": "彰化",
+      "town": "溪州鄉",
+      "type": "勞務",
+      "recruit_type": "公開取得報價單或企劃書",
+      "budget": "800,000",
+      "date": "115/12/21",
+      "deadline": "115/12/29",
+      "status": "招標中",
+      "winner": "",
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI3Nzg=",
+      "history": [],
+      "is_activity": false,
+      "src_org": "溪州鄉公所"
     },
     {
       "id": "115GL710",
@@ -1878,70 +1942,6 @@
       ],
       "is_activity": true,
       "src_org": "大埔鄉公所"
-    },
-    {
-      "id": "1151209-d0fa",
-      "title": "虎尾鎮116年社區培力專業輔導計畫委託專業服務",
-      "org": "雲林縣虎尾鎮公所",
-      "region": "雲林",
-      "town": "虎尾鎮",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "1,495,000",
-      "date": "115/12/22",
-      "deadline": "115/12/29",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzUwMDg=",
-      "history": [
-        {
-          "year": 2026,
-          "title": "115-F007 褒忠鄉115年社區培力專業輔導計畫",
-          "winner": "土也環境股份有限公司",
-          "award_price": "1,000,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2025,
-          "title": "114-82 「西螺鎮115年度社區培力專業輔導計畫」勞務採購案",
-          "winner": "可遊永續股份有限公司",
-          "award_price": "1,250,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        },
-        {
-          "year": 2024,
-          "title": "113-06 「西螺鎮113年度社區培力專業輔導計畫」勞務採購案",
-          "winner": "可遊永續股份有限公司",
-          "award_price": "750,000元",
-          "bidder_count": "1",
-          "base_price": "未公開",
-          "budget": ""
-        }
-      ],
-      "is_activity": true,
-      "src_org": "虎尾鎮公所"
-    },
-    {
-      "id": "1151028",
-      "title": "「溪州鄉清潔隊環保設施興辦事業計畫暨特定目的事業用地變更」委託技術服務案",
-      "org": "彰化縣溪州鄉公所",
-      "region": "彰化",
-      "town": "溪州鄉",
-      "type": "勞務",
-      "recruit_type": "公開取得報價單或企劃書",
-      "budget": "800,000",
-      "date": "115/12/21",
-      "deadline": "115/12/29",
-      "status": "招標中",
-      "winner": "",
-      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/tpam?pk=NzE0MzI3Nzg=",
-      "history": [],
-      "is_activity": false,
-      "src_org": "溪州鄉公所"
     }
   ]
 }
